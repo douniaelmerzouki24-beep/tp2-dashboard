@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="js/dashboard.js" defer></script>
+</head>
+
+<body class="page-dashboard">
+
+    <div class="dashboard-layout">
+
+        <!-- HEADER -->
+        <header class="topbar">
+
+            <h2>CampusTrack</h2>
+
+            <div class="topbar__right">
+                <span>Administration</span>
+                <a href="login.html" class="button button--outline">
+                    Déconnexion
+                </a>
+            </div>
+
+        </header>
+
+
+        <!-- MENU -->
+        <nav class="sidebar" aria-label="Navigation principale">
+
+            <p class="sidebar__title">MENU</p>
+
+            <a href="dashboard.html" class="sidebar__link sidebar__link--active">
+                Tableau de bord
+            </a>
+
+            <a href="#statistiques" class="sidebar__link">
+                Statistiques
+            </a>
+
+            <a href="#graphiques" class="sidebar__link">
+                Graphiques
+            </a>
+
+            <a href="#inscriptions" class="sidebar__link">
+                Inscriptions
+            </a>
+
+        </nav>
+
+
+        <!-- CONTENU PRINCIPAL -->
+        <main class="dashboard-main">
+
+            <section class="page-heading">
+                <h1>Tableau de bord</h1>
+                <p>Bienvenue dans votre espace de suivi des étudiants.</p>
+            </section>
+
+
+            <!-- CARTES STATISTIQUES -->
+            <section class="stats-grid" id="statistiques">
+
+                <article class="stat-card">
+                    <p class="stat-card__label">Étudiants</p>
+                    <p class="stat-card__value">124</p>
+                </article>
+
+                <article class="stat-card">
+                    <p class="stat-card__label">Présence</p>
+                    <p class="stat-card__value">92 %</p>
+                </article>
+
+                <article class="stat-card">
+                    <p class="stat-card__label">Moyenne</p>
+                    <p class="stat-card__value">13,4</p>
+                </article>
+
+                <article class="stat-card">
+                    <p class="stat-card__label">TP rendus</p>
+                    <p class="stat-card__value">87 %</p>
+                </article>
+
+            </section>
+
+
+            <!-- GRAPHIQUES -->
+            <section class="charts-grid" id="graphiques">
+
+                <article class="content-card">
+
+                    <h2>Inscriptions par mois</h2>
+
+                    <div class="graphique">
+                        <canvas id="graph-inscriptions"></canvas>
+                    </div>
+
+                </article>
+
+
+                <article class="content-card">
+
+                    <h2>Répartition par filière</h2>
+
+                    <div class="graphique">
+                        <canvas id="graph-filieres"></canvas>
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- TABLEAU -->
+            <section class="content-card table-card" id="inscriptions">
+
+                <h2>Les 5 dernières inscriptions</h2>
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <caption>
+                            Liste des dernières inscriptions
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Étudiant</th>
+                                <th scope="col">E-mail</th>
+                                <th scope="col">Filière</th>
+                                <th scope="col">Date</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Salma Amrani</td>
+                                <td>salma@example.com</td>
+                                <td>Informatique</td>
+                                <td>28/11/2026</td>
+                            </tr>
+
+                            <tr>
+                                <td>Yassine Karim</td>
+                                <td>yassine@example.com</td>
+                                <td>Gestion</td>
+                                <td>27/11/2026</td>
+                            </tr>
+
+                            <tr>
+                                <td>Imane Bennis</td>
+                                <td>imane@example.com</td>
+                                <td>Réseaux</td>
+                                <td>26/11/2026</td>
+                            </tr>
+
+                            <tr>
+                                <td>Omar Haddad</td>
+                                <td>omar@example.com</td>
+                                <td>Informatique</td>
+                                <td>25/11/2026</td>
+                            </tr>
+
+                            <tr>
+                                <td>Hiba Alaoui</td>
+                                <td>hiba@example.com</td>
+                                <td>Gestion</td>
+                                <td>24/11/2026</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

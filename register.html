@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/validation.js" defer></script>
+</head>
+<body class="page-auth">
+
+    <main class="auth-card">
+        <h1>Créer un compte</h1>
+        <p>Inscrivez-vous sur CampusTrack</p>
+
+        <form id="inscription" novalidate>
+
+            <div class="form-group">
+                <label for="nom">Nom complet</label>
+                <input type="text" id="nom" name="nom" required>
+                <small class="erreur" id="err-nom"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required>
+                <small class="erreur" id="err-email"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Mot de passe</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    minlength="8"
+                    required
+                >
+                <small class="erreur" id="err-password"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="confirmation">Confirmer le mot de passe</label>
+                <input
+                    type="password"
+                    id="confirmation"
+                    name="confirmation"
+                    required
+                >
+                <small class="erreur" id="err-confirmation"></small>
+            </div>
+
+            <button type="submit" class="button button--primary">
+                S'inscrire
+            </button>
+
+        </form>
+
+        <p>
+            Vous avez déjà un compte ?
+            <a href="login.html">Se connecter</a>
+        </p>
+    </main>
+
+</body>
+</html>
